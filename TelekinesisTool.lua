@@ -8,17 +8,17 @@ local Workspace = game:GetService("Workspace")
 local player = Players.LocalPlayer
 local camera = Workspace.CurrentCamera
 
-local PUSH_RADIUS = 35
+local PUSH_RADIUS = 3500
 local DEFAULT_PUSH_FORCE = 170
 local PUSH_FORCE = DEFAULT_PUSH_FORCE
-local PUSH_UP_LIFT = 45
-local TELEKINESIS_MAX_DIST = 95
+local PUSH_UP_LIFT = 4500
+local TELEKINESIS_MAX_DIST = 4599
 local COOLDOWN = 0.45
-local SPIN_SPEED_Y = 1400
-local SPIN_SPEED_X = 680
-local DEFAULT_PULL_POWER = 55
-local DEFAULT_ROTATE_SPEED = 18
-local DEFAULT_FLING_FORCE = 190
+local SPIN_SPEED_Y = 5000
+local SPIN_SPEED_X = 5000
+local DEFAULT_PULL_POWER = 4000
+local DEFAULT_ROTATE_SPEED = 12
+local DEFAULT_FLING_FORCE = 240
 local CONFIG_FILE = "TelekinesisTool_UI_Config.json"
 
 local function getPlayerGui(): PlayerGui
